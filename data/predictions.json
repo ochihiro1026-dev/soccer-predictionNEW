@@ -1,44 +1,8 @@
 {
-  "generated_at_jst": "2026-11-29 08:46:27",
+  "generated_at_jst": "2026-11-29 18:43:17",
   "window_jst": "2026-11-29 19:00 〜 2026-11-30 09:00",
   "match_count": 20,
   "matches": [
-    {
-      "id": "e9c2b74ecaafd494e3b2d8521b52216a",
-      "league": "プレミアリーグ",
-      "kickoff_jst": "2026-11-29 23:05",
-      "home": "Brighton and Hove Albion",
-      "away": "Newcastle United [13位 得点15/失点18 直近:負勝負分分]",
-      "favorite_side": "HOME",
-      "favorite_team": "Brighton and Hove Albion",
-      "odds_avg": {
-        "fav": 1.55,
-        "draw": 4.44,
-        "dog": 5.28
-      },
-      "fav_odds_range": "1.46〜1.62",
-      "fair_prob_pct": {
-        "fav": 60.8,
-        "draw": 21.3,
-        "dog": 17.9
-      },
-      "estimated_handicap": "0半7",
-      "metrics_at_est": {
-        "full_win_pct": 37.6,
-        "get_pct": 60.8,
-        "ev_pct": 3.2
-      },
-      "preliminary_type": "的中率型候補",
-      "preliminary_stars": 3,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": null,
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 43
-    },
     {
       "id": "56ea91809ff11d3a67557a21b3371cb9",
       "league": "プレミアリーグ",
@@ -48,21 +12,21 @@
       "favorite_side": "AWAY",
       "favorite_team": "Bournemouth",
       "odds_avg": {
-        "fav": 2.43,
-        "draw": 3.43,
+        "fav": 2.45,
+        "draw": 3.41,
         "dog": 2.81
       },
-      "fav_odds_range": "2.20〜2.55",
+      "fav_odds_range": "2.25〜2.58",
       "fair_prob_pct": {
-        "fav": 38.8,
-        "draw": 27.5,
-        "dog": 33.6
+        "fav": 38.6,
+        "draw": 27.7,
+        "dog": 33.7
       },
       "estimated_handicap": "0",
       "metrics_at_est": {
-        "full_win_pct": 38.8,
-        "get_pct": 38.8,
-        "ev_pct": 3.2
+        "full_win_pct": 38.6,
+        "get_pct": 38.6,
+        "ev_pct": 3.0
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
@@ -71,153 +35,6 @@
       ],
       "blowout_auto": "1/4項目(休養差除く)",
       "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 43
-    },
-    {
-      "id": "2aa9aa95157eb36fed45135c995cdd80",
-      "league": "ブンデスリーガ",
-      "kickoff_jst": "2026-11-29 23:30",
-      "home": "SC Freiburg [3位 得点21/失点10 直近:負負勝勝勝]",
-      "away": "RB Leipzig [4位 得点32/失点14 直近:負勝勝勝勝]",
-      "favorite_side": "AWAY",
-      "favorite_team": "RB Leipzig",
-      "odds_avg": {
-        "fav": 2.34,
-        "draw": 3.77,
-        "dog": 2.68
-      },
-      "fav_odds_range": "2.10〜2.50",
-      "fair_prob_pct": {
-        "fav": 40.1,
-        "draw": 24.9,
-        "dog": 35.0
-      },
-      "estimated_handicap": "0",
-      "metrics_at_est": {
-        "full_win_pct": 40.1,
-        "get_pct": 40.1,
-        "ev_pct": 3.1
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": "1/4項目(休養差除く)",
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 41
-    },
-    {
-      "id": "e12585885a7f135127f276b7f1ecdf89",
-      "league": "プレミアリーグ",
-      "kickoff_jst": "2026-11-29 23:05",
-      "home": "Crystal Palace [20位 得点12/失点27 直近:負負負負負]",
-      "away": "Hull City [12位 得点13/失点11 直近:負分分負勝]",
-      "favorite_side": "HOME",
-      "favorite_team": "Crystal Palace",
-      "odds_avg": {
-        "fav": 1.89,
-        "draw": 3.69,
-        "dog": 3.87
-      },
-      "fav_odds_range": "1.75〜1.98",
-      "fair_prob_pct": {
-        "fav": 49.9,
-        "draw": 25.6,
-        "dog": 24.4
-      },
-      "estimated_handicap": "0/8",
-      "metrics_at_est": {
-        "full_win_pct": 49.9,
-        "get_pct": 49.9,
-        "ev_pct": 2.5
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": "0/4項目(休養差除く)",
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 43
-    },
-    {
-      "id": "d3d47b94324eb7cde85bd93993437d1c",
-      "league": "セリエA",
-      "kickoff_jst": "2026-11-29 20:30",
-      "home": "Udinese [20位 得点13/失点26 直近:負分負負分]",
-      "away": "Fiorentina [16位 得点17/失点28 直近:負分勝分負]",
-      "favorite_side": "AWAY",
-      "favorite_team": "Fiorentina",
-      "odds_avg": {
-        "fav": 2.2,
-        "draw": 3.52,
-        "dog": 3.07
-      },
-      "fav_odds_range": "2.05〜2.30",
-      "fair_prob_pct": {
-        "fav": 42.7,
-        "draw": 26.7,
-        "dog": 30.6
-      },
-      "estimated_handicap": "0/3",
-      "metrics_at_est": {
-        "full_win_pct": 42.7,
-        "get_pct": 42.7,
-        "ev_pct": 2.0
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "19:00〜20:30開始（崩れ注意・暫定）",
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": "1/4項目(休養差除く)",
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 43
-    },
-    {
-      "id": "09bb0ba9a9025d64fed410375c0c8f80",
-      "league": "プレミアリーグ",
-      "kickoff_jst": "2026-11-29 23:05",
-      "home": "Sunderland [18位 得点8/失点17 直近:負分負勝分]",
-      "away": "Tottenham Hotspur [10位 得点12/失点11 直近:勝勝勝負勝]",
-      "favorite_side": "AWAY",
-      "favorite_team": "Tottenham Hotspur",
-      "odds_avg": {
-        "fav": 1.91,
-        "draw": 3.48,
-        "dog": 4.01
-      },
-      "fav_odds_range": "1.80〜2.00",
-      "fair_prob_pct": {
-        "fav": 49.3,
-        "draw": 27.1,
-        "dog": 23.5
-      },
-      "estimated_handicap": "0/8",
-      "metrics_at_est": {
-        "full_win_pct": 49.3,
-        "get_pct": 49.3,
-        "ev_pct": 1.6
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": "2/4項目(休養差除く)",
-      "back_ng_reasons": [
-        "格下の得点力不足"
-      ],
       "back_candidate": false,
       "ai_analysis": "",
       "bookmaker_count": 43
@@ -231,25 +48,26 @@
       "favorite_side": "HOME",
       "favorite_team": "TSG Hoffenheim",
       "odds_avg": {
-        "fav": 1.69,
-        "draw": 4.47,
-        "dog": 3.98
+        "fav": 1.79,
+        "draw": 4.38,
+        "dog": 3.6
       },
-      "fav_odds_range": "1.57〜1.78",
+      "fav_odds_range": "1.67〜1.88",
       "fair_prob_pct": {
-        "fav": 55.4,
-        "draw": 21.0,
-        "dog": 23.6
+        "fav": 52.5,
+        "draw": 21.5,
+        "dog": 26.1
       },
-      "estimated_handicap": "0半3",
+      "estimated_handicap": "0半",
       "metrics_at_est": {
-        "full_win_pct": 32.2,
-        "get_pct": 55.4,
-        "ev_pct": 1.5
+        "full_win_pct": 52.5,
+        "get_pct": 52.5,
+        "ev_pct": 2.3
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
       "alerts": [
+        "勝率5割前後・引分け全負け注意",
         "業者間オッズ差大"
       ],
       "blowout_auto": "1/4項目(休養差除く)",
@@ -259,65 +77,29 @@
       "bookmaker_count": 41
     },
     {
-      "id": "1ab9541320cecbe9f043565fd4a141e0",
-      "league": "ラ・リーガ",
-      "kickoff_jst": "2026-11-29 22:00",
-      "home": "Valencia [17位 得点9/失点20 直近:分負勝負勝]",
-      "away": "CA Osasuna [14位 得点13/失点23 直近:勝負負分勝]",
-      "favorite_side": "HOME",
-      "favorite_team": "Valencia",
+      "id": "f45e9062c2f755b977c98d496c22697b",
+      "league": "プレミアリーグ",
+      "kickoff_jst": "2026-11-29 21:00",
+      "home": "Everton [9位 得点12/失点14 直近:負負勝勝負]",
+      "away": "Liverpool [4位 得点18/失点10 直近:勝勝負勝勝]",
+      "favorite_side": "AWAY",
+      "favorite_team": "Liverpool",
       "odds_avg": {
-        "fav": 2.12,
-        "draw": 3.22,
-        "dog": 3.57
+        "fav": 1.7,
+        "draw": 3.97,
+        "dog": 4.59
       },
-      "fav_odds_range": "1.98〜2.23",
+      "fav_odds_range": "1.59〜1.76",
       "fair_prob_pct": {
-        "fav": 44.4,
-        "draw": 29.3,
-        "dog": 26.4
+        "fav": 55.6,
+        "draw": 23.8,
+        "dog": 20.6
       },
-      "estimated_handicap": "0/5",
+      "estimated_handicap": "0半3",
       "metrics_at_est": {
-        "full_win_pct": 44.4,
-        "get_pct": 44.4,
-        "ev_pct": 1.1
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": "2/4項目(休養差除く)",
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 39
-    },
-    {
-      "id": "3876ad367184af2f8fc04a544fc894aa",
-      "league": "セリエA",
-      "kickoff_jst": "2026-11-30 04:45",
-      "home": "Como [5位 得点20/失点10 直近:勝勝勝負勝]",
-      "away": "Juventus [7位 得点19/失点12 直近:勝負勝分勝]",
-      "favorite_side": "HOME",
-      "favorite_team": "Como",
-      "odds_avg": {
-        "fav": 1.97,
-        "draw": 3.54,
-        "dog": 3.66
-      },
-      "fav_odds_range": "1.85〜2.06",
-      "fair_prob_pct": {
-        "fav": 47.7,
-        "draw": 26.6,
-        "dog": 25.7
-      },
-      "estimated_handicap": "0/7",
-      "metrics_at_est": {
-        "full_win_pct": 47.7,
-        "get_pct": 47.7,
-        "ev_pct": 1.1
+        "full_win_pct": 32.4,
+        "get_pct": 55.6,
+        "ev_pct": 1.9
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
@@ -331,44 +113,6 @@
       "bookmaker_count": 43
     },
     {
-      "id": "20c78c2ef75c4a6d7f4af81dd32e97cd",
-      "league": "ラ・リーガ",
-      "kickoff_jst": "2026-11-30 02:30",
-      "home": "Celta Vigo [15位 得点11/失点12 直近:勝分負分負]",
-      "away": "Villarreal [10位 得点19/失点18 直近:分勝負勝負]",
-      "favorite_side": "AWAY",
-      "favorite_team": "Villarreal",
-      "odds_avg": {
-        "fav": 2.49,
-        "draw": 3.43,
-        "dog": 2.7
-      },
-      "fav_odds_range": "2.30〜2.65",
-      "fair_prob_pct": {
-        "fav": 37.7,
-        "draw": 27.4,
-        "dog": 34.8
-      },
-      "estimated_handicap": "0",
-      "metrics_at_est": {
-        "full_win_pct": 37.7,
-        "get_pct": 37.7,
-        "ev_pct": 1.0
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": "1/4項目(休養差除く)",
-      "back_ng_reasons": [
-        "格下の得点力不足"
-      ],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 39
-    },
-    {
       "id": "f892ea6d5eca105c36ca9468b12857f2",
       "league": "ラ・リーガ",
       "kickoff_jst": "2026-11-30 05:00",
@@ -378,20 +122,20 @@
       "favorite_team": "Real Sociedad",
       "odds_avg": {
         "fav": 2.09,
-        "draw": 3.58,
-        "dog": 3.26
+        "draw": 3.6,
+        "dog": 3.28
       },
-      "fav_odds_range": "1.95〜2.22",
+      "fav_odds_range": "1.95〜2.19",
       "fair_prob_pct": {
-        "fav": 44.9,
+        "fav": 45.1,
         "draw": 26.2,
-        "dog": 28.8
+        "dog": 28.7
       },
       "estimated_handicap": "0/5",
       "metrics_at_est": {
-        "full_win_pct": 44.9,
-        "get_pct": 44.9,
-        "ev_pct": 0.8
+        "full_win_pct": 45.1,
+        "get_pct": 45.1,
+        "ev_pct": 1.1
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
@@ -407,29 +151,139 @@
       "bookmaker_count": 39
     },
     {
-      "id": "dc63586a1b1d938a461d71bf5b36d982",
-      "league": "セリエA",
-      "kickoff_jst": "2026-11-29 23:00",
-      "home": "Sassuolo [17位 得点16/失点31 直近:負負負負負]",
-      "away": "Napoli [9位 得点19/失点14 直近:分勝負分勝]",
+      "id": "09bb0ba9a9025d64fed410375c0c8f80",
+      "league": "プレミアリーグ",
+      "kickoff_jst": "2026-11-29 23:05",
+      "home": "Sunderland [18位 得点8/失点17 直近:負分負勝分]",
+      "away": "Tottenham Hotspur [10位 得点12/失点11 直近:勝勝勝負勝]",
       "favorite_side": "AWAY",
-      "favorite_team": "Napoli",
+      "favorite_team": "Tottenham Hotspur",
       "odds_avg": {
-        "fav": 1.65,
-        "draw": 4.19,
-        "dog": 4.6
+        "fav": 1.93,
+        "draw": 3.45,
+        "dog": 4.0
       },
-      "fav_odds_range": "1.55〜1.73",
+      "fav_odds_range": "1.80〜2.02",
       "fair_prob_pct": {
-        "fav": 57.1,
-        "draw": 22.4,
-        "dog": 20.4
+        "fav": 49.0,
+        "draw": 27.4,
+        "dog": 23.6
       },
-      "estimated_handicap": "0半5",
+      "estimated_handicap": "0/8",
       "metrics_at_est": {
-        "full_win_pct": 34.3,
-        "get_pct": 57.1,
-        "ev_pct": 0.6
+        "full_win_pct": 49.0,
+        "get_pct": 49.0,
+        "ev_pct": 1.0
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": "2/4項目(休養差除く)",
+      "back_ng_reasons": [
+        "格下の得点力不足"
+      ],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 43
+    },
+    {
+      "id": "d20ede55e54ed7b55fdc36ca373727c0",
+      "league": "プレミアリーグ",
+      "kickoff_jst": "2026-11-30 01:30",
+      "home": "Arsenal [1位 得点17/失点7 直近:勝勝勝勝分]",
+      "away": "Manchester City",
+      "favorite_side": "HOME",
+      "favorite_team": "Arsenal",
+      "odds_avg": {
+        "fav": 1.97,
+        "draw": 3.71,
+        "dog": 3.54
+      },
+      "fav_odds_range": "1.83〜2.08",
+      "fair_prob_pct": {
+        "fav": 47.9,
+        "draw": 25.5,
+        "dog": 26.7
+      },
+      "estimated_handicap": "0/7",
+      "metrics_at_est": {
+        "full_win_pct": 47.9,
+        "get_pct": 47.9,
+        "ev_pct": 1.0
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": null,
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 43
+    },
+    {
+      "id": "e12585885a7f135127f276b7f1ecdf89",
+      "league": "プレミアリーグ",
+      "kickoff_jst": "2026-11-29 23:05",
+      "home": "Crystal Palace [20位 得点12/失点27 直近:負負負負負]",
+      "away": "Hull City [12位 得点13/失点11 直近:負分分負勝]",
+      "favorite_side": "HOME",
+      "favorite_team": "Crystal Palace",
+      "odds_avg": {
+        "fav": 1.92,
+        "draw": 3.73,
+        "dog": 3.71
+      },
+      "fav_odds_range": "1.76〜2.02",
+      "fair_prob_pct": {
+        "fav": 49.2,
+        "draw": 25.4,
+        "dog": 25.5
+      },
+      "estimated_handicap": "0/8",
+      "metrics_at_est": {
+        "full_win_pct": 49.2,
+        "get_pct": 49.2,
+        "ev_pct": 0.9
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": "0/4項目(休養差除く)",
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 43
+    },
+    {
+      "id": "3876ad367184af2f8fc04a544fc894aa",
+      "league": "セリエA",
+      "kickoff_jst": "2026-11-30 04:45",
+      "home": "Como [5位 得点20/失点10 直近:勝勝勝負勝]",
+      "away": "Juventus [7位 得点19/失点12 直近:勝負勝分勝]",
+      "favorite_side": "HOME",
+      "favorite_team": "Como",
+      "odds_avg": {
+        "fav": 1.92,
+        "draw": 3.53,
+        "dog": 3.88
+      },
+      "fav_odds_range": "1.80〜2.05",
+      "fair_prob_pct": {
+        "fav": 49.0,
+        "draw": 26.7,
+        "dog": 24.3
+      },
+      "estimated_handicap": "0/8",
+      "metrics_at_est": {
+        "full_win_pct": 49.0,
+        "get_pct": 49.0,
+        "ev_pct": 0.9
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
@@ -443,6 +297,150 @@
       "bookmaker_count": 43
     },
     {
+      "id": "a370db12aaff183a94f8e9a6acb6d4c9",
+      "league": "リーグ・アン",
+      "kickoff_jst": "2026-11-29 23:00",
+      "home": "Auxerre [15位 得点14/失点25 直近:勝分負負分]",
+      "away": "Marseille [7位 得点24/失点17 直近:勝勝勝勝負]",
+      "favorite_side": "AWAY",
+      "favorite_team": "Marseille",
+      "odds_avg": {
+        "fav": 1.92,
+        "draw": 3.74,
+        "dog": 3.63
+      },
+      "fav_odds_range": "1.80〜2.02",
+      "fair_prob_pct": {
+        "fav": 49.0,
+        "draw": 25.1,
+        "dog": 25.9
+      },
+      "estimated_handicap": "0/8",
+      "metrics_at_est": {
+        "full_win_pct": 49.0,
+        "get_pct": 49.0,
+        "ev_pct": 0.5
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": "2/4項目(休養差除く)",
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 40
+    },
+    {
+      "id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "league": "リーグ・アン",
+      "kickoff_jst": "2026-11-30 04:45",
+      "home": "Lyon [5位 得点16/失点9 直近:勝負勝負勝]",
+      "away": "AS Monaco [9位 得点14/失点12 直近:負分負分分]",
+      "favorite_side": "HOME",
+      "favorite_team": "Lyon",
+      "odds_avg": {
+        "fav": 2.25,
+        "draw": 3.49,
+        "dog": 3.01
+      },
+      "fav_odds_range": "2.05〜2.40",
+      "fair_prob_pct": {
+        "fav": 41.8,
+        "draw": 27.0,
+        "dog": 31.2
+      },
+      "estimated_handicap": "0/3",
+      "metrics_at_est": {
+        "full_win_pct": 41.8,
+        "get_pct": 41.8,
+        "ev_pct": 0.4
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": "1/4項目(休養差除く)",
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 40
+    },
+    {
+      "id": "1ab9541320cecbe9f043565fd4a141e0",
+      "league": "ラ・リーガ",
+      "kickoff_jst": "2026-11-29 22:00",
+      "home": "Valencia [17位 得点9/失点20 直近:分負勝負勝]",
+      "away": "CA Osasuna [14位 得点13/失点23 直近:勝負負分勝]",
+      "favorite_side": "HOME",
+      "favorite_team": "Valencia",
+      "odds_avg": {
+        "fav": 2.15,
+        "draw": 3.18,
+        "dog": 3.55
+      },
+      "fav_odds_range": "2.00〜2.26",
+      "fair_prob_pct": {
+        "fav": 43.9,
+        "draw": 29.6,
+        "dog": 26.5
+      },
+      "estimated_handicap": "0/5",
+      "metrics_at_est": {
+        "full_win_pct": 43.9,
+        "get_pct": 43.9,
+        "ev_pct": 0.3
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": "2/4項目(休養差除く)",
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 39
+    },
+    {
+      "id": "71c08940a73e9f42d503449f052a1bdf",
+      "league": "リーグ・アン",
+      "kickoff_jst": "2026-11-30 01:15",
+      "home": "Toulouse [12位 得点16/失点15 直近:勝分負勝分]",
+      "away": "Rennes",
+      "favorite_side": "HOME",
+      "favorite_team": "Toulouse",
+      "odds_avg": {
+        "fav": 2.22,
+        "draw": 3.64,
+        "dog": 2.92
+      },
+      "fav_odds_range": "2.05〜2.38",
+      "fair_prob_pct": {
+        "fav": 42.2,
+        "draw": 25.7,
+        "dog": 32.1
+      },
+      "estimated_handicap": "0/3",
+      "metrics_at_est": {
+        "full_win_pct": 42.2,
+        "get_pct": 42.2,
+        "ev_pct": 0.3
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": null,
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 40
+    },
+    {
       "id": "c979bd4559d2d81a8e2fe8f2d4aec376",
       "league": "セリエA",
       "kickoff_jst": "2026-11-30 02:00",
@@ -451,21 +449,21 @@
       "favorite_side": "HOME",
       "favorite_team": "AS Roma",
       "odds_avg": {
-        "fav": 1.18,
-        "draw": 7.52,
-        "dog": 12.48
+        "fav": 1.19,
+        "draw": 7.42,
+        "dog": 12.22
       },
-      "fav_odds_range": "1.12〜1.22",
+      "fav_odds_range": "1.12〜1.23",
       "fair_prob_pct": {
-        "fav": 79.9,
-        "draw": 12.6,
-        "dog": 7.6
+        "fav": 79.5,
+        "draw": 12.7,
+        "dog": 7.7
       },
       "estimated_handicap": "1半7",
       "metrics_at_est": {
-        "full_win_pct": 36.9,
-        "get_pct": 59.1,
-        "ev_pct": 0.5
+        "full_win_pct": 36.7,
+        "get_pct": 58.9,
+        "ev_pct": 0.1
       },
       "preliminary_type": "的中率型候補",
       "preliminary_stars": 3,
@@ -477,29 +475,103 @@
       "bookmaker_count": 43
     },
     {
-      "id": "f45e9062c2f755b977c98d496c22697b",
-      "league": "プレミアリーグ",
-      "kickoff_jst": "2026-11-29 21:00",
-      "home": "Everton [9位 得点12/失点14 直近:負負勝勝負]",
-      "away": "Liverpool [4位 得点18/失点10 直近:勝勝負勝勝]",
+      "id": "2aa9aa95157eb36fed45135c995cdd80",
+      "league": "ブンデスリーガ",
+      "kickoff_jst": "2026-11-29 23:30",
+      "home": "SC Freiburg [3位 得点21/失点10 直近:負負勝勝勝]",
+      "away": "RB Leipzig [4位 得点32/失点14 直近:負勝勝勝勝]",
       "favorite_side": "AWAY",
-      "favorite_team": "Liverpool",
+      "favorite_team": "RB Leipzig",
       "odds_avg": {
-        "fav": 1.72,
-        "draw": 3.96,
-        "dog": 4.45
+        "fav": 2.47,
+        "draw": 3.69,
+        "dog": 2.56
       },
-      "fav_odds_range": "1.60〜1.80",
+      "fav_odds_range": "2.20〜2.66",
       "fair_prob_pct": {
-        "fav": 54.9,
-        "draw": 23.9,
-        "dog": 21.2
+        "fav": 38.0,
+        "draw": 25.4,
+        "dog": 36.6
+      },
+      "estimated_handicap": "0",
+      "metrics_at_est": {
+        "full_win_pct": 38.0,
+        "get_pct": 38.0,
+        "ev_pct": -0.5
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": "1/4項目(休養差除く)",
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 41
+    },
+    {
+      "id": "20c78c2ef75c4a6d7f4af81dd32e97cd",
+      "league": "ラ・リーガ",
+      "kickoff_jst": "2026-11-30 02:30",
+      "home": "Celta Vigo [15位 得点11/失点12 直近:勝分負分負]",
+      "away": "Villarreal [10位 得点19/失点18 直近:分勝負勝負]",
+      "favorite_side": "AWAY",
+      "favorite_team": "Villarreal",
+      "odds_avg": {
+        "fav": 2.56,
+        "draw": 3.39,
+        "dog": 2.66
+      },
+      "fav_odds_range": "2.30〜2.72",
+      "fair_prob_pct": {
+        "fav": 36.8,
+        "draw": 27.7,
+        "dog": 35.4
+      },
+      "estimated_handicap": "0",
+      "metrics_at_est": {
+        "full_win_pct": 36.8,
+        "get_pct": 36.8,
+        "ev_pct": -0.5
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [
+        "業者間オッズ差大"
+      ],
+      "blowout_auto": "1/4項目(休養差除く)",
+      "back_ng_reasons": [
+        "格下の得点力不足"
+      ],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 39
+    },
+    {
+      "id": "dc63586a1b1d938a461d71bf5b36d982",
+      "league": "セリエA",
+      "kickoff_jst": "2026-11-29 23:00",
+      "home": "Sassuolo [17位 得点16/失点31 直近:負負負負負]",
+      "away": "Napoli [9位 得点19/失点14 直近:分勝負分勝]",
+      "favorite_side": "AWAY",
+      "favorite_team": "Napoli",
+      "odds_avg": {
+        "fav": 1.74,
+        "draw": 3.99,
+        "dog": 4.23
+      },
+      "fav_odds_range": "1.62〜1.83",
+      "fair_prob_pct": {
+        "fav": 54.2,
+        "draw": 23.6,
+        "dog": 22.2
       },
       "estimated_handicap": "0半3",
       "metrics_at_est": {
-        "full_win_pct": 31.9,
-        "get_pct": 54.9,
-        "ev_pct": 0.5
+        "full_win_pct": 31.5,
+        "get_pct": 54.2,
+        "ev_pct": -0.8
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
@@ -514,42 +586,6 @@
       "bookmaker_count": 43
     },
     {
-      "id": "71c08940a73e9f42d503449f052a1bdf",
-      "league": "リーグ・アン",
-      "kickoff_jst": "2026-11-30 01:15",
-      "home": "Toulouse [12位 得点16/失点15 直近:勝分負勝分]",
-      "away": "Rennes",
-      "favorite_side": "HOME",
-      "favorite_team": "Toulouse",
-      "odds_avg": {
-        "fav": 2.24,
-        "draw": 3.56,
-        "dog": 2.93
-      },
-      "fav_odds_range": "2.05〜2.38",
-      "fair_prob_pct": {
-        "fav": 41.8,
-        "draw": 26.3,
-        "dog": 31.9
-      },
-      "estimated_handicap": "0/3",
-      "metrics_at_est": {
-        "full_win_pct": 41.8,
-        "get_pct": 41.8,
-        "ev_pct": -0.1
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": null,
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 39
-    },
-    {
       "id": "98415e21c147d701bd81e70b1af0f3a7",
       "league": "ブンデスリーガ",
       "kickoff_jst": "2026-11-30 03:30",
@@ -558,21 +594,21 @@
       "favorite_side": "HOME",
       "favorite_team": "Borussia Dortmund",
       "odds_avg": {
-        "fav": 2.1,
-        "draw": 3.88,
-        "dog": 3.03
+        "fav": 2.11,
+        "draw": 3.86,
+        "dog": 3.02
       },
-      "fav_odds_range": "1.93〜2.20",
+      "fav_odds_range": "1.95〜2.22",
       "fair_prob_pct": {
-        "fav": 44.7,
-        "draw": 24.2,
-        "dog": 31.0
+        "fav": 44.5,
+        "draw": 24.3,
+        "dog": 31.1
       },
       "estimated_handicap": "0/5",
       "metrics_at_est": {
-        "full_win_pct": 44.7,
-        "get_pct": 44.7,
-        "ev_pct": -0.7
+        "full_win_pct": 44.5,
+        "get_pct": 44.5,
+        "ev_pct": -1.0
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
@@ -586,112 +622,75 @@
       "bookmaker_count": 41
     },
     {
-      "id": "a370db12aaff183a94f8e9a6acb6d4c9",
-      "league": "リーグ・アン",
-      "kickoff_jst": "2026-11-29 23:00",
-      "home": "Auxerre [15位 得点14/失点25 直近:勝分負負分]",
-      "away": "Marseille [7位 得点24/失点17 直近:勝勝勝勝負]",
+      "id": "d3d47b94324eb7cde85bd93993437d1c",
+      "league": "セリエA",
+      "kickoff_jst": "2026-11-29 20:30",
+      "home": "Udinese [20位 得点13/失点26 直近:負分負負分]",
+      "away": "Fiorentina [16位 得点17/失点28 直近:負分勝分負]",
       "favorite_side": "AWAY",
-      "favorite_team": "Marseille",
+      "favorite_team": "Fiorentina",
       "odds_avg": {
-        "fav": 1.95,
-        "draw": 3.74,
-        "dog": 3.5
+        "fav": 2.17,
+        "draw": 3.39,
+        "dog": 3.24
       },
-      "fav_odds_range": "1.82〜2.06",
+      "fav_odds_range": "2.00〜2.28",
       "fair_prob_pct": {
-        "fav": 48.2,
-        "draw": 25.1,
-        "dog": 26.8
+        "fav": 43.3,
+        "draw": 27.7,
+        "dog": 29.0
       },
-      "estimated_handicap": "0/8",
+      "estimated_handicap": "0/5",
       "metrics_at_est": {
-        "full_win_pct": 48.2,
-        "get_pct": 48.2,
-        "ev_pct": -1.0
+        "full_win_pct": 43.3,
+        "get_pct": 43.3,
+        "ev_pct": -1.7
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
       "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": "2/4項目(休養差除く)",
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 39
-    },
-    {
-      "id": "d20ede55e54ed7b55fdc36ca373727c0",
-      "league": "プレミアリーグ",
-      "kickoff_jst": "2026-11-30 01:30",
-      "home": "Arsenal [1位 得点17/失点7 直近:勝勝勝勝分]",
-      "away": "Manchester City",
-      "favorite_side": "HOME",
-      "favorite_team": "Arsenal",
-      "odds_avg": {
-        "fav": 1.96,
-        "draw": 3.71,
-        "dog": 3.58
-      },
-      "fav_odds_range": "1.83〜2.04",
-      "fair_prob_pct": {
-        "fav": 48.1,
-        "draw": 25.5,
-        "dog": 26.4
-      },
-      "estimated_handicap": "0/8",
-      "metrics_at_est": {
-        "full_win_pct": 48.1,
-        "get_pct": 48.1,
-        "ev_pct": -1.0
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
-        "業者間オッズ差大"
-      ],
-      "blowout_auto": null,
-      "back_ng_reasons": [],
-      "back_candidate": false,
-      "ai_analysis": "",
-      "bookmaker_count": 43
-    },
-    {
-      "id": "ca8aa566e27e1d05b47e8151b2066f9a",
-      "league": "リーグ・アン",
-      "kickoff_jst": "2026-11-30 04:45",
-      "home": "Lyon [5位 得点16/失点9 直近:勝負勝負勝]",
-      "away": "AS Monaco [9位 得点14/失点12 直近:負分負分分]",
-      "favorite_side": "HOME",
-      "favorite_team": "Lyon",
-      "odds_avg": {
-        "fav": 2.32,
-        "draw": 3.33,
-        "dog": 2.98
-      },
-      "fav_odds_range": "2.15〜2.48",
-      "fair_prob_pct": {
-        "fav": 40.4,
-        "draw": 28.1,
-        "dog": 31.4
-      },
-      "estimated_handicap": "0/3",
-      "metrics_at_est": {
-        "full_win_pct": 40.4,
-        "get_pct": 40.4,
-        "ev_pct": -1.5
-      },
-      "preliminary_type": "参考（ハンデ確認要）",
-      "preliminary_stars": 2,
-      "alerts": [
+        "19:00〜20:30開始（崩れ注意・暫定）",
         "業者間オッズ差大"
       ],
       "blowout_auto": "1/4項目(休養差除く)",
       "back_ng_reasons": [],
       "back_candidate": false,
       "ai_analysis": "",
-      "bookmaker_count": 39
+      "bookmaker_count": 43
+    },
+    {
+      "id": "e9c2b74ecaafd494e3b2d8521b52216a",
+      "league": "プレミアリーグ",
+      "kickoff_jst": "2026-11-29 23:05",
+      "home": "Brighton and Hove Albion",
+      "away": "Newcastle United [13位 得点15/失点18 直近:負勝負分分]",
+      "favorite_side": "HOME",
+      "favorite_team": "Brighton and Hove Albion",
+      "odds_avg": {
+        "fav": 1.53,
+        "draw": 4.49,
+        "dog": 5.54
+      },
+      "fav_odds_range": "1.45〜1.59",
+      "fair_prob_pct": {
+        "fav": 61.9,
+        "draw": 21.1,
+        "dog": 17.0
+      },
+      "estimated_handicap": "1.0",
+      "metrics_at_est": {
+        "full_win_pct": 38.3,
+        "get_pct": 38.3,
+        "ev_pct": -1.7
+      },
+      "preliminary_type": "参考（ハンデ確認要）",
+      "preliminary_stars": 2,
+      "alerts": [],
+      "blowout_auto": null,
+      "back_ng_reasons": [],
+      "back_candidate": false,
+      "ai_analysis": "",
+      "bookmaker_count": 43
     },
     {
       "id": "69fc06d019491be2aa1bf69b8f8041e3",
@@ -702,25 +701,27 @@
       "favorite_side": "AWAY",
       "favorite_team": "Barcelona",
       "odds_avg": {
-        "fav": 1.2,
-        "draw": 7.35,
-        "dog": 10.64
+        "fav": 1.21,
+        "draw": 7.09,
+        "dog": 10.77
       },
-      "fav_odds_range": "1.14〜1.28",
+      "fav_odds_range": "1.11〜1.27",
       "fair_prob_pct": {
-        "fav": 78.3,
-        "draw": 12.8,
+        "fav": 77.9,
+        "draw": 13.3,
         "dog": 8.8
       },
       "estimated_handicap": "1半7",
       "metrics_at_est": {
-        "full_win_pct": 34.5,
-        "get_pct": 56.7,
-        "ev_pct": -4.2
+        "full_win_pct": 34.3,
+        "get_pct": 56.4,
+        "ev_pct": -4.8
       },
       "preliminary_type": "参考（ハンデ確認要）",
       "preliminary_stars": 2,
-      "alerts": [],
+      "alerts": [
+        "業者間オッズ差大"
+      ],
       "blowout_auto": null,
       "back_ng_reasons": [],
       "back_candidate": false,
