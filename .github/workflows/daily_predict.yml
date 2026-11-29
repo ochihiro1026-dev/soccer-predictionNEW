@@ -1,9 +1,7 @@
 name: Daily Soccer Predictions
 
 on:
-  schedule:
-    - cron: "0 21 * * *"
-    - cron: "0 9 * * *"
+  # 定時実行は停止（新サイト soccer-yosou に移行したため）。手動実行だけ残す
   workflow_dispatch:
 
 permissions:
